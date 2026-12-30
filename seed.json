@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Cámara de fotos",
+    "detail": "Para viaje a Antigua",
+    "price": 1200,
+    "zone": "Zona 4"
+  },
+  {
+    "name": "Licuadora",
+    "detail": "Electrodoméstico",
+    "price": 850,
+    "zone": "Zona 1"
+  },
+  {
+    "name": "Bolso de cuero",
+    "detail": "Para trabajo",
+    "price": 1500,
+    "zone": "Zona 10"
+  },
+  {
+    "name": "Bicicleta",
+    "detail": "Para usar en la ciudad",
+    "price": 2500,
+    "zone": "Zona 5"
+  },
+  {
+    "name": "Televisor 4K",
+    "detail": "Para sala de estar",
+    "price": 3200,
+    "zone": "Zona 3"
+  },
+  {
+    "name": "Viaje a Cancún",
+    "detail": "Vacaciones familia",
+    "price": 3500,
+    "zone": "Zona 4"
+  }
+]
